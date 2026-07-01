@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Local data, checkpoints, and outputs
+data/
+checkpoints/
+output/
+outputs/
+logs/
+tensorboard/
+wandb/
+results/
+result_plots/
+segmentation_results/
+tracking_results/
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+*.onnx
+
+# Generated archives and temporary files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.tmp
+*.bak
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Anonymous-review hygiene
+paper*.tex
+*_review*.tex
+vbmtrack_supplementary.*
